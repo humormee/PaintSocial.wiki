@@ -9,19 +9,26 @@
 * ### Kin Ka Tse - backend
     * primarily works on the backend
 
-
-* Monday
+## Work Breakdown
+* ### Monday (July 19)
     * Continue setting up skeleton of project for hosting to Heroku - All
-    * Setup auth - All
-    * Write methods for backend to save information for profiles - Kin Ka
+    * Setup user authentication - All
+    * Write methods for backend to save information for profiles - Kin Ka & Justin
     * Write react components for displaying profile index page - Eric
-    * Learn more about plugins for painting - Justin
-* Tuesday
+    * Learn more about plugins for painting - Justin & Miguel
+    * Fixing GitHub wiki issues - Miguel
+    * CSS - Miguel
+
+* ### Tuesday (July 20)
     * Finish profile MVP - All
     * Write methods for backend to save information for paintings - Kin Ka
     * Write react components for displaying painting show page - Eric
     * Implement painting plugin - Justin
-* Wednesday
-    * 
-* Thursday
-* Friday
+    * CSS - Miguel
+    * Discuss tasks for the next day - All
+
+* ### Wednesday (July 20)
+
+* ### Thursday (July 20)
+
+* ### Friday (July 20)
