@@ -8,3 +8,11 @@
 * Justin Ernst - leader
     * checks code before merging to main branch
     * helps out where needed
+
+* Monday
+    * Continue setting up skeleton of project for hosting to Heroku - All
+    * Write methods for backend to save information for profiles - Kin Ka
+* Tuesday
+* Wednesday
+* Thursday
+* Friday
