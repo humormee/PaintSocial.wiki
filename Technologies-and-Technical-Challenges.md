@@ -4,10 +4,10 @@
 
 ## Technical Challenges
 
-* ### Painting App
+* #### Painting App
   * Creating a good painting application within the website
   * Applying CRUD functionality to the paintings creating using the painting app
 
-* ### Git workflow
+* #### Git workflow
   * Completely avoiding merge conflicts
   * Fixing merge conflicts
