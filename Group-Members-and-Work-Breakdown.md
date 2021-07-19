@@ -1,13 +1,14 @@
 ## Members
-* Eric Tran - frontend
-    * primarily works on the frontend
-* Miguel Dela Cruz - flex
-    * jumps between frontend, backend and misc.
-* Kin Ka Tse - backend
-    * primarily works on the backend
-* Justin Ernst - leader
+* ### Justin Ernst - leader
     * checks code before merging to main branch
     * helps out where needed
+* ### Eric Tran - frontend
+    * primarily works on the frontend
+* ### Miguel Dela Cruz - flex
+    * jumps between frontend, backend and misc.
+* ### Kin Ka Tse - backend
+    * primarily works on the backend
+
 
 * Monday
     * Continue setting up skeleton of project for hosting to Heroku - All
